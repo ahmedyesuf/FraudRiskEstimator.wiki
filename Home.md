@@ -8,4 +8,4 @@ The IPPBX case is described modeled using conceptual modeling approach (CME) as 
 
 The Main window of FraudRiskEstimator
 
-[The main window](https://github.com/ahmedyesuf/FraudRiskEstimator/blob/master/e-service%20model/prototype.png)
+![](https://github.com/ahmedyesuf/FraudRiskEstimator/blob/master/e-service%20model/prototype.png)
